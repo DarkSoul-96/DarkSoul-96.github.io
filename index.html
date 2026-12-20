@@ -1,98 +1,177 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<!-- هيكل الموقع: المحتوى والأقسام هنا. الشكل في style.css والتفاعل في app.js -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dark Soul — Offline-first security & Python tools | أدوات أمان وبايثون</title>
-<meta name="description" content="Useful offline-first Python tools for security and Arabic speakers, by Dark Soul. أدوات بايثون مفيدة تشتغل أوفلاين للأمان والناطقين بالعربية.">
-<style>
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#07040f;color:#e8ffff;line-height:1.6}
-.wrap{max-width:960px;margin:0 auto;padding:48px 20px}
-h1{font-size:2.6rem;margin:0 0 8px;color:#00e5ff}
-.sub{font-size:1.15rem;color:#cfd8ff}
-a{color:#00e5ff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:28px 0}
-.card{background:#120a2a;border:1px solid #3a1d78;border-radius:14px;padding:18px}
-.card h3{margin:0 0 6px}
-.card h3 a{text-decoration:none}
-.tag{display:inline-block;background:#1b1740;border:1px solid #2c2660;border-radius:999px;padding:2px 10px;font-size:.8rem;color:#ffd24a}
-.cta{display:inline-block;background:#ff2d95;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;margin:8px 8px 8px 0}
-.cta.alt{background:#1b1740;border:1px solid #00e5ff;color:#00e5ff}
-footer{margin-top:40px;color:#9aa3c7;font-size:.95rem;border-top:1px solid #2c2660;padding-top:18px}
-</style>
+<title>Dark Soul — Offline Security & Python Tools | Dark Code</title>
+<meta name="description" content="Free offline-first security and Python tools, plus 161 Dark Code lessons. أدوات أمان وبايثون مجانية تشتغل أوفلاين، و١٦١ حلقة تعليمية.">
+<meta property="og:title" content="Dark Soul — Tools that work offline. Lessons that stick.">
+<meta property="og:description" content="18+ free tools · 161 lessons · English with Arabic subtitles">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darksoul-96.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌑</text></svg>">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
-<h1>Dark Soul</h1>
-<p class="sub"><strong>Useful, offline-first tools for security, Python, and Arabic speakers.</strong><br>
-أدوات مفيدة تشتغل أوفلاين، للأمان وبايثون والناطقين بالعربية.</p>
-<p>📍 Dubai, UAE · Every tool is dependency-free Python with tests and a bilingual README — clone, run, done.</p>
-<a class="cta" href="https://github.com/DarkSoul-96">⭐ Star the tools on GitHub</a>
-<a class="cta alt" href="https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g">🎓 Dark Code on YouTube</a>
 
-<h2>🔐 Security tools | أدوات أمان</h2>
-<div class="grid">
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/log-redactor">log-redactor</a></h3><p>Share a log without leaking secrets — redacts emails, IPs, tokens &amp; cards, fully offline.</p><span class="tag">privacy</span></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/spot-phishing-urls">spot-phishing-urls</a></h3><p>Check a suspicious link <strong>without opening it</strong> — offline phishing-signal score.</p><span class="tag">phishing</span></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/jwt-decoder-offline">jwt-decoder-offline</a></h3><p>Decode any JWT locally — header, claims, expiry &amp; warnings, never pasted online.</p><span class="tag">jwt</span></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/secret-scanner-lite">secret-scanner-lite</a></h3><p>Find accidentally committed secrets before someone else does.</p><span class="tag">devsecops</span></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/env-example-generator">env-example-generator</a></h3><p>A safe <code>.env.example</code> from your real <code>.env</code> — values never copied.</p><span class="tag">dotenv</span></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/password-strength-checker">password-strength-checker</a></h3><p>Estimate password strength locally — nothing is sent anywhere.</p><span class="tag">password</span></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/subnet-calculator-cli">subnet-calculator-cli</a></h3><p>Network, broadcast &amp; usable hosts from any IP/CIDR — offline, EN/AR.</p><span class="tag">networking</span></div>
-</div>
+<nav><div class="wrap nav-in">
+  <a class="logo" href="#"><span class="logo-badge">🌑</span>Dark&nbsp;<span>Soul</span></a>
+  <div class="nav-links">
+    <a href="#tools">Tools · الأدوات</a>
+    <a href="#courses">Courses · الكورسات</a>
+    <a href="#path">Path · الطريق</a>
+    <a href="#resources">Resources · المصادر</a>
+    <a class="nav-cta" href="https://github.com/DarkSoul-96">⭐ GitHub</a>
+  </div>
+</div></nav>
 
-<h2>🐍 Python utilities | أدوات بايثون</h2>
-<div class="grid">
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/csv-profiler-lite">csv-profiler-lite</a></h3><p>Profile a CSV: types, missing values, duplicates, numeric stats.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/duplicate-file-finder">duplicate-file-finder</a></h3><p>Find duplicate files by content hash (read-only).</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/llm-cost-calculator">llm-cost-calculator</a></h3><p>Estimate LLM API costs from token usage, with monthly projections.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/cron-explainer">cron-explainer</a></h3><p>Understand any cron schedule in seconds — plain English &amp; Arabic, offline.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/chmod-calculator">chmod-calculator</a></h3><p>Convert 755 ↔ rwxr-xr-x with EN/AR explanation, offline.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/json-toolkit-offline">json-toolkit-offline</a></h3><p>Format, check &amp; query JSON locally — never paste it online.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/timestamp-converter-offline">timestamp-converter-offline</a></h3><p>Unix time ↔ human time, UTC/Dubai/Egypt, offline.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/curated-learning-resources">curated-learning-resources</a></h3><p>Hand-picked free learning projects by other people, linked to their original authors with credit.</p></div>
-</div>
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span> Free &amp; open source · مجاني ومفتوح المصدر</span>
+      <h1>Tools that work <span class="grad">offline.</span><br>Lessons that stick.</h1>
+      <p class="lead">Security &amp; Python tools that never send your data anywhere — clone, run, done. Plus complete Dark Code courses, in English with Arabic subtitles.
+      <span class="ar">أدوات أمان وبايثون ما تبعتش بياناتك لأي مكان — وكورسات كاملة بالإنجليزية مع ترجمة عربية.</span></p>
+      <div class="btns">
+        <a class="btn btn-main" href="#tools">🧰 Explore the tools</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g">▶ Watch Dark Code</a>
+      </div>
+      <p class="hero-note">📍 Dubai, UAE · No dependencies · Tests included · Bilingual README in every repo</p>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="term-bar"><span class="tdot" style="background:#ff5f57"></span><span class="tdot" style="background:#febc2e"></span><span class="tdot" style="background:#28c840"></span><span class="term-title">dark-soul — zsh</span></div>
+      <div class="term-body"><span class="c-prompt">$</span> <span class="c-cmd">python3 spot_phishing.py "http://paypa1-secure.xyz/login"</span>
+<span class="c-warn">⚠ risk score: 87/100 — likely phishing</span>
+<span class="c-dim">  · lookalike domain · urgent path · no TLS</span>
 
-<h2>🌙 Arabic | بالعربية</h2>
-<div class="grid">
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/learn-programming-arabic">learn-programming-arabic</a></h3><p>خارطة طريق مجانية لتعلم البرمجة خطوة بخطوة.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/arabic-text-cleaner">arabic-text-cleaner</a></h3><p>تنظيف وتطبيع النص العربي — tiny, dependency-free.</p></div>
-<div class="card"><h3><a href="https://github.com/DarkSoul-96/arabic-number-words">arabic-number-words</a></h3><p>تفقيط الأرقام بالعربية — integers to Arabic words.</p></div>
-</div>
+<span class="c-prompt">$</span> <span class="c-cmd">python3 jwt_decoder.py $TOKEN</span>
+<span class="c-ok">✓ decoded locally — nothing left this machine</span>
+<span class="c-dim">  exp: in 42 minutes · alg: HS256</span>
 
+<span class="c-prompt">$</span> <span class="c-cmd">python3 cron_explainer.py "0 9 * * 1"</span>
+<span class="c-pink">→ Every Monday at 09:00 · كل يوم اثنين الساعة ٩</span>
 
-<h2>🎓 Learn with Dark Code | اتعلم مع Dark Code</h2>
-<p>161 complete lessons + a daily Kali Linux course, English with Arabic subtitles. ١٦١ حلقة كاملة + كورس كالي لينكس يومي، بالإنجليزية مع ترجمة عربية.</p>
-<div class="grid">
-<div class="card"><h3><a href="https://www.youtube.com/playlist?list=PLWXJ781JScVc">Python</a></h3><p>41 lessons, from zero to projects.</p></div>
-<div class="card"><h3><a href="https://www.youtube.com/playlist?list=PLUoxWw8Sor8Y">Web Development</a></h3><p>30 lessons: HTML, CSS, JavaScript.</p></div>
-<div class="card"><h3><a href="https://www.youtube.com/playlist?list=PLdCSgswP4SOk">Cybersecurity</a></h3><p>30 lessons, lab-based and ethical.</p></div>
-<div class="card"><h3><a href="https://www.youtube.com/playlist?list=PLc9V-TmJxQAI">Kali Linux</a></h3><p>40-episode course, one new episode daily.</p></div>
-<div class="card"><h3><a href="https://www.youtube.com/playlist?list=PLIoAt4twqEVc">AI</a></h3><p>30 lessons on artificial intelligence.</p></div>
-<div class="card"><h3><a href="https://www.youtube.com/playlist?list=PLO7i0PBgklA4">UX Design</a></h3><p>30 lessons on user experience.</p></div>
-</div>
+<span class="c-prompt">$</span> <span class="cursor"></span></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>18+</b><span>Free tools · أداة مجانية</span></div>
+    <div class="stat"><b>161</b><span>Complete lessons · حلقة كاملة</span></div>
+    <div class="stat"><b>6</b><span>Courses · كورسات</span></div>
+    <div class="stat"><b>100%</b><span>Offline-first · بدون إنترنت</span></div>
+  </div>
+</div></header>
 
-<h2>🗺️ Learning path | طريق التعلم</h2>
-<p><strong>1.</strong> Python basics → <strong>2.</strong> Build small tools → <strong>3.</strong> Web (HTML/CSS/JS) → <strong>4.</strong> Linux &amp; networking → <strong>5.</strong> Cybersecurity in labs → <strong>6.</strong> Ship a project and share it.</p>
-<p>ابدأ بأساسيات بايثون، ابنِ أدوات صغيرة، بعدين الويب، لينكس والشبكات، الأمن السيبراني في مختبرات، وفي الآخر انشر مشروعك وشاركه.</p>
+<section id="tools"><div class="wrap reveal">
+  <p class="kicker">Open Source Tools</p>
+  <h2>Built to be used, not admired.</h2>
+  <p class="sec-sub">Every tool is dependency-free Python with tests and a bilingual README. If one saves you time, a ⭐ on GitHub helps other people find it. كل أداة بايثون بدون مكتبات خارجية، باختبارات وشرح بالعربي والإنجليزي.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-f="all">All · الكل</button>
+    <button class="tab" data-f="security">🔐 Security · أمان</button>
+    <button class="tab" data-f="python">🐍 Python · أدوات</button>
+    <button class="tab" data-f="arabic">🌙 Arabic · بالعربية</button>
+  </div>
+  <div class="grid" id="toolGrid">
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/log-redactor"><span class="go">↗</span><div class="icon">🕵️</div><h3>log-redactor</h3><p>Share a log without leaking secrets — redacts emails, IPs, tokens &amp; cards, fully offline.</p><div class="tags"><span class="tag">privacy</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/spot-phishing-urls"><span class="go">↗</span><div class="icon">🎣</div><h3>spot-phishing-urls</h3><p>Check a suspicious link without opening it — offline phishing-signal score.</p><div class="tags"><span class="tag">phishing</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/jwt-decoder-offline"><span class="go">↗</span><div class="icon">🎟️</div><h3>jwt-decoder-offline</h3><p>Decode any JWT locally — header, claims, expiry &amp; warnings, never pasted online.</p><div class="tags"><span class="tag">jwt</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/secret-scanner-lite"><span class="go">↗</span><div class="icon">🔎</div><h3>secret-scanner-lite</h3><p>Find accidentally committed secrets before someone else does.</p><div class="tags"><span class="tag">devsecops</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/env-example-generator"><span class="go">↗</span><div class="icon">🧪</div><h3>env-example-generator</h3><p>A safe .env.example from your real .env — values never copied.</p><div class="tags"><span class="tag">dotenv</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/password-strength-checker"><span class="go">↗</span><div class="icon">🔑</div><h3>password-strength-checker</h3><p>Estimate password strength locally — nothing is sent anywhere.</p><div class="tags"><span class="tag">password</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/subnet-calculator-cli"><span class="go">↗</span><div class="icon">🌐</div><h3>subnet-calculator-cli</h3><p>Network, broadcast &amp; usable hosts from any IP/CIDR — offline, EN/AR.</p><div class="tags"><span class="tag">networking</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="security" href="https://github.com/DarkSoul-96/chmod-calculator"><span class="go">↗</span><div class="icon">🛡️</div><h3>chmod-calculator</h3><p>Convert 755 ↔ rwxr-xr-x with a plain-English &amp; Arabic explanation.</p><div class="tags"><span class="tag">linux</span><span class="tag">permissions</span></div></a>
+    <a class="card" data-cat="python" href="https://github.com/DarkSoul-96/csv-profiler-lite"><span class="go">↗</span><div class="icon">📊</div><h3>csv-profiler-lite</h3><p>Profile a CSV: types, missing values, duplicates, numeric stats.</p><div class="tags"><span class="tag">data</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="python" href="https://github.com/DarkSoul-96/duplicate-file-finder"><span class="go">↗</span><div class="icon">👯</div><h3>duplicate-file-finder</h3><p>Find duplicate files by content hash — read-only, safe by design.</p><div class="tags"><span class="tag">files</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="python" href="https://github.com/DarkSoul-96/llm-cost-calculator"><span class="go">↗</span><div class="icon">🤖</div><h3>llm-cost-calculator</h3><p>Estimate LLM API costs from token usage, with monthly projections.</p><div class="tags"><span class="tag">ai</span><span class="tag">cost</span></div></a>
+    <a class="card" data-cat="python" href="https://github.com/DarkSoul-96/cron-explainer"><span class="go">↗</span><div class="icon">⏰</div><h3>cron-explainer</h3><p>Understand any cron schedule in seconds — plain English &amp; Arabic, offline.</p><div class="tags"><span class="tag">cron</span><span class="tag">arabic</span></div></a>
+    <a class="card" data-cat="python" href="https://github.com/DarkSoul-96/json-toolkit-offline"><span class="go">↗</span><div class="icon">🧰</div><h3>json-toolkit-offline</h3><p>Format, validate &amp; query JSON locally instead of pasting it into websites.</p><div class="tags"><span class="tag">json</span><span class="tag">privacy</span></div></a>
+    <a class="card" data-cat="python" href="https://github.com/DarkSoul-96/timestamp-converter-offline"><span class="go">↗</span><div class="icon">🕐</div><h3>timestamp-converter-offline</h3><p>Unix timestamps ↔ human time in UTC, Dubai &amp; Egypt — both ways.</p><div class="tags"><span class="tag">time</span><span class="tag">arabic</span></div></a>
+    <a class="card" data-cat="arabic" href="https://github.com/DarkSoul-96/learn-programming-arabic"><span class="go">↗</span><div class="icon">🗺️</div><h3>learn-programming-arabic</h3><p>خارطة طريق مجانية لتعلم البرمجة خطوة بخطوة، من الصفر.</p><div class="tags"><span class="tag">roadmap</span><span class="tag">arabic</span></div></a>
+    <a class="card" data-cat="arabic" href="https://github.com/DarkSoul-96/arabic-text-cleaner"><span class="go">↗</span><div class="icon">✨</div><h3>arabic-text-cleaner</h3><p>تنظيف وتطبيع النص العربي — tiny and dependency-free.</p><div class="tags"><span class="tag">arabic</span><span class="tag gold">⭐ v1.0</span></div></a>
+    <a class="card" data-cat="arabic" href="https://github.com/DarkSoul-96/arabic-number-words"><span class="go">↗</span><div class="icon">🔢</div><h3>arabic-number-words</h3><p>تفقيط الأرقام بالعربية — integers to Arabic words.</p><div class="tags"><span class="tag">arabic</span></div></a>
+    <a class="card" data-cat="arabic" href="https://github.com/DarkSoul-96/curated-learning-resources"><span class="go">↗</span><div class="icon">📚</div><h3>curated-learning-resources</h3><p>Hand-picked free learning projects by other people, linked to their authors with credit.</p><div class="tags"><span class="tag">learning</span><span class="tag">awesome</span></div></a>
+  </div>
+</div></section>
 
-<h2>📚 Curated learning resources | مصادر تعلم منسّقة</h2>
-<p>Excellent free projects by other people — links go to the original authors, please star them there. مشاريع مجانية ممتازة لناس تانية — الروابط بتوديك لأصحابها الأصليين، ادعموهم هناك.</p>
-<div class="grid">
-<div class="card"><h3><a href="https://roadmap.sh">roadmap.sh</a></h3><p>Visual roadmaps for every developer path.</p></div>
-<div class="card"><h3><a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp</a></h3><p>Full free curriculum with projects &amp; certifications.</p></div>
-<div class="card"><h3><a href="https://developer.mozilla.org">MDN Web Docs</a></h3><p>The web platform reference by Mozilla.</p></div>
-<div class="card"><h3><a href="https://github.com/codecrafters-io/build-your-own-x">build-your-own-x</a></h3><p>Learn by rebuilding real technology from scratch.</p></div>
-<div class="card"><h3><a href="https://cs50.harvard.edu/x/">CS50</a></h3><p>Harvard's famous intro to computer science.</p></div>
-<div class="card"><h3><a href="https://github.com/OWASP/CheatSheetSeries">OWASP Cheat Sheets</a></h3><p>Practical application-security guidance.</p></div>
-</div>
+<section id="courses"><div class="wrap reveal">
+  <p class="kicker">Dark Code Academy</p>
+  <h2>Learn it. Build it. Ship it.</h2>
+  <p class="sec-sub">161 complete lessons plus a daily Kali Linux course — English narration, Arabic subtitles in every video. ١٦١ حلقة كاملة وكورس كالي يومي، ترجمة عربية في كل فيديو.</p>
+  <div class="grid" style="margin-top:36px">
+    <a class="card course" href="https://www.youtube.com/playlist?list=PLWXJ781JScVc"><span class="go">▶</span><div class="icon">🐍</div><h3>Python</h3><p>From zero to real projects — the language behind every tool above.</p><div class="meta"><span>41 lessons</span><span>Complete ✓</span></div><div class="bar"><i style="width:100%"></i></div></a>
+    <a class="card course" href="https://www.youtube.com/playlist?list=PLUoxWw8Sor8Y"><span class="go">▶</span><div class="icon">🌍</div><h3>Web Development</h3><p>HTML, CSS &amp; JavaScript — build pages people actually use.</p><div class="meta"><span>30 lessons</span><span>Complete ✓</span></div><div class="bar"><i style="width:100%"></i></div></a>
+    <a class="card course" href="https://www.youtube.com/playlist?list=PLdCSgswP4SOk"><span class="go">▶</span><div class="icon">🔐</div><h3>Cybersecurity</h3><p>Ethical, lab-based security — think like a defender.</p><div class="meta"><span>30 lessons</span><span>Complete ✓</span></div><div class="bar"><i style="width:100%"></i></div></a>
+    <a class="card course" href="https://www.youtube.com/playlist?list=PLc9V-TmJxQAI"><span class="go">▶</span><div class="icon">🐉</div><h3>Kali Linux</h3><p>40 episodes, real terminal work — one new episode every day.</p><div class="meta"><span>40 episodes</span><span>Daily 🔥</span></div><div class="bar"><i style="width:25%"></i></div></a>
+    <a class="card course" href="https://www.youtube.com/playlist?list=PLIoAt4twqEVc"><span class="go">▶</span><div class="icon">🧠</div><h3>Artificial Intelligence</h3><p>How modern AI works, explained without the hype.</p><div class="meta"><span>30 lessons</span><span>Complete ✓</span></div><div class="bar"><i style="width:100%"></i></div></a>
+    <a class="card course" href="https://www.youtube.com/playlist?list=PLO7i0PBgklA4"><span class="go">▶</span><div class="icon">🎨</div><h3>UX Design</h3><p>Design experiences people love, not just screens.</p><div class="meta"><span>30 lessons</span><span>Complete ✓</span></div><div class="bar"><i style="width:100%"></i></div></a>
+  </div>
+</div></section>
 
-<footer>
-<p><strong>Transparency | الشفافية</strong><br>
-Projects here are built with AI assistance and published under my supervision and review. I do not claim to have hand-written code that I did not write.<br>
-المشاريع هنا اتعملت بمساعدة الذكاء الاصطناعي واتنشرت تحت إشرافي ومراجعتي، ومش بدّعي إني كتبت بإيدي كود ما كتبتوش.</p>
-<p>If a tool saved you time, a ⭐ on GitHub helps other people find it. لو أداة نفعتك، نجمة على GitHub تساعد غيرك يوصلها.</p>
-</footer>
-</div>
+<section id="path"><div class="wrap reveal">
+  <p class="kicker">The Roadmap</p>
+  <h2>Your path, step by step.</h2>
+  <p class="sec-sub">No overwhelm. One stage at a time, each one building on the last. من غير تشتيت — مرحلة مرحلة، وكل واحدة تبني على اللي قبلها.</p>
+  <div class="path">
+    <div class="step"><b class="num">1</b><h4>Python Basics</h4><p>أساسيات بايثون</p></div>
+    <div class="step"><b class="num">2</b><h4>Build Small Tools</h4><p>ابنِ أدوات صغيرة</p></div>
+    <div class="step"><b class="num">3</b><h4>Web</h4><p>HTML · CSS · JS</p></div>
+    <div class="step"><b class="num">4</b><h4>Linux &amp; Networks</h4><p>لينكس والشبكات</p></div>
+    <div class="step"><b class="num">5</b><h4>Cybersecurity</h4><p>الأمن في مختبرات</p></div>
+    <div class="step"><b class="num">6</b><h4>Ship &amp; Share</h4><p>انشر مشروعك</p></div>
+  </div>
+</div></section>
+
+<section id="resources"><div class="wrap reveal">
+  <p class="kicker">Curated For You</p>
+  <h2>Great work by other people.</h2>
+  <p class="sec-sub">Excellent free projects — links go to the original authors, please star them there. مشاريع ممتازة لناس تانية — الروابط لأصحابها الأصليين، ادعموهم هناك.</p>
+  <div class="grid" style="margin-top:36px">
+    <a class="card" href="https://roadmap.sh"><span class="go">↗</span><div class="icon">🧭</div><h3>roadmap.sh</h3><p>Visual roadmaps for every developer path.</p></a>
+    <a class="card" href="https://github.com/freeCodeCamp/freeCodeCamp"><span class="go">↗</span><div class="icon">🏕️</div><h3>freeCodeCamp</h3><p>Full free curriculum with projects &amp; certifications.</p></a>
+    <a class="card" href="https://developer.mozilla.org"><span class="go">↗</span><div class="icon">🦊</div><h3>MDN Web Docs</h3><p>The web platform reference by Mozilla.</p></a>
+    <a class="card" href="https://github.com/codecrafters-io/build-your-own-x"><span class="go">↗</span><div class="icon">🏗️</div><h3>build-your-own-x</h3><p>Learn by rebuilding real technology from scratch.</p></a>
+    <a class="card" href="https://cs50.harvard.edu/x/"><span class="go">↗</span><div class="icon">🎓</div><h3>CS50</h3><p>Harvard's famous intro to computer science.</p></a>
+    <a class="card" href="https://github.com/OWASP/CheatSheetSeries"><span class="go">↗</span><div class="icon">🦉</div><h3>OWASP Cheat Sheets</h3><p>Practical application-security guidance.</p></a>
+  </div>
+
+  <div class="cta-banner">
+    <h2>Start today. Stay consistent.</h2>
+    <p>One lesson a day and one small tool a week beats a hundred saved bookmarks. حلقة كل يوم وأداة صغيرة كل أسبوع أحسن من مية رابط محفوظ.</p>
+    <div class="btns">
+      <a class="btn btn-main" href="https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g">▶ Subscribe to Dark Code</a>
+      <a class="btn btn-ghost" href="https://github.com/DarkSoul-96">⭐ Follow on GitHub</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a class="logo" href="#" style="margin-bottom:16px"><span class="logo-badge">🌑</span>Dark&nbsp;<span>Soul</span></a>
+      <p class="foot-note"><strong style="color:#fff">Transparency · الشفافية</strong><br>
+      Projects here are built with AI assistance and published under my supervision and review. I do not claim to have hand-written code that I did not write.<br>
+      المشاريع هنا اتعملت بمساعدة الذكاء الاصطناعي واتنشرت تحت إشرافي ومراجعتي.</p>
+    </div>
+    <div><h5>Tools · الأدوات</h5>
+      <a href="https://github.com/DarkSoul-96/log-redactor">log-redactor</a>
+      <a href="https://github.com/DarkSoul-96/spot-phishing-urls">spot-phishing-urls</a>
+      <a href="https://github.com/DarkSoul-96/jwt-decoder-offline">jwt-decoder-offline</a>
+      <a href="https://github.com/DarkSoul-96/cron-explainer">cron-explainer</a>
+      <a href="https://github.com/DarkSoul-96">All repositories →</a>
+    </div>
+    <div><h5>Learn · اتعلم</h5>
+      <a href="https://www.youtube.com/playlist?list=PLWXJ781JScVc">Python Course</a>
+      <a href="https://www.youtube.com/playlist?list=PLc9V-TmJxQAI">Kali Linux Course</a>
+      <a href="https://www.youtube.com/playlist?list=PLdCSgswP4SOk">Cybersecurity Course</a>
+      <a href="https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g">Dark Code on YouTube</a>
+      <a href="https://www.facebook.com/profile.php?id=61586505825219">Dark Code on Facebook</a>
+    </div>
+  </div>
+  <div class="copy"><span>© 2026 Dark Soul · Dubai, UAE</span><span>Built offline-first · اتبنى ليشتغل أوفلاين 🌑</span></div>
+</div></footer>
+
+<script src="app.js" defer></script>
 </body>
 </html>
